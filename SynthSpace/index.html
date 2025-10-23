@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SynthSpace Observatory — From Creativity to the Cosmos</title>
+  <meta name="description" content="SynthSpace Observatory — independent astrophotography & research by Synth Studios. Observation logs, gallery, and mission updates." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <div class="brand-badge" aria-hidden="true">
+          <!-- circle emblem placeholder -->
+          <img src="assets/synthspace.png" alt="" />
+        </div>
+        <div class="brand-text">
+          <div class="title">SynthSpace</div>
+          <div class="subtitle">Observatory</div>
+        </div>
+      </a>
+
+      <button id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" class="nav-toggle">☰</button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#log">Observation Log</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>SynthSpace Observatory</h1>
+        <p class="lead">Independent astrophotography & observational research — from your room to the stars.</p>
+        <p class="meta">Director: Atharva A • <em>Ex Terra, Ad Astra</em></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#gallery">View Gallery</a>
+          <a class="btn ghost" href="#log">Open Log</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <img src="assets/orion.jpg" alt="Orion Nebula — SynthSpace capture" />
+          <div class="hero-caption">Orion Nebula — SynthSpace Observatory</div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section container">
+      <h2>About SynthSpace Observatory</h2>
+      <p>
+        SynthSpace Observatory is the independent astrophotography & research initiative of Synth Studios.
+        We document deep-sky objects, planetary targets, and transient events using accessible DSLR astrophotography, and publish observation logs for community science and outreach.
+      </p>
+      <div class="features-grid">
+        <article>
+          <h3>Mission</h3>
+          <p>Document and analyze celestial objects using accessible equipment and open tools.</p>
+        </article>
+        <article>
+          <h3>Research</h3>
+          <p>Maintain an open observation log, contribute to citizen science projects, and create reproducible datasets.</p>
+        </article>
+        <article>
+          <h3>Outreach</h3>
+          <p>Share discoveries, tutorials, and astrophotography techniques via social channels and Synth Studio.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container">
+      <h2>Gallery — Selected Captures</h2>
+      <p class="muted">Click any image to preview. (Website still in development) </p>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Replace these with your photos; include descriptive alt text -->
+        <figure class="gallery-item">
+          <img src="assets/orion.jpg" alt="Orion Nebula (M42) — SynthSpace capture" data-full="assets/orion-large.jpg" />
+          <figcaption>Orion Nebula (M42)</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/synthspace.png" alt="Pleiades (M45) — SynthSpace capture" data-full="assets/pleiades-large.jpg" />
+          <figcaption>Pleiades (M45)</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/synthspace.png" alt="Milky Way core — SynthSpace capture" data-full="assets/milkyway-large.jpg" />
+          <figcaption>Milky Way — Core</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/synthspace.png" alt="Moon surface detail — SynthSpace capture" data-full="assets/moon-large.jpg" />
+          <figcaption>Moon — Crater studies</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/synthspace.png" alt="ISS transit — SynthSpace capture" data-full="assets/iss-large.jpg" />
+          <figcaption>ISS transit</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/synthspace.png" alt="Messier 4 — Globular cluster captured by SynthSpace" data-full="assets/m4-large.jpg" />
+          <figcaption>Messier 4 (M4)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="log" class="section container">
+      <h2>Observation Log</h2>
+      <p class="muted">Add an observation entry — entries are saved in your browser so your SynthSpace log stays local and portable.</p>
+
+      <form id="log-form" class="log-form" aria-label="Observation entry form">
+        <div class="form-row">
+          <label for="objName">Object</label>
+          <input id="objName" name="object" required placeholder="e.g., Orion Nebula (M42)" />
+        </div>
+
+        <div class="form-row">
+          <label for="obsDate">Date & Time</label>
+          <input id="obsDate" name="datetime" type="datetime-local" required />
+        </div>
+
+        <div class="form-row">
+          <label for="equipment">Equipment</label>
+          <input id="equipment" name="equipment" placeholder="e.g., Canon 200D, 50mm, Tripod" />
+        </div>
+
+        <div class="form-row">
+          <label for="settings">Settings</label>
+          <input id="settings" name="settings" placeholder="e.g., 30s, ISO1600, f/2.8" />
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Observations or findings"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Save Entry</button>
+          <button type="button" id="clear-log" class="btn muted">Clear Log</button>
+        </div>
+      </form>
+
+      <div class="log-table-wrap">
+        <table class="log-table" aria-live="polite">
+          <thead>
+            <tr>
+              <th>Object</th>
+              <th>Date & Time</th>
+              <th>Equipment</th>
+              <th>Settings</th>
+              <th>Notes</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="log-entries">
+            <!-- populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="missions" class="section container">
+      <h2>Current Missions</h2>
+      <ul class="missions-list">
+        <li><strong>Project LUNA:</strong> Lunar mapping & crater shadow analysis</li>
+        <li><strong>Project NEBULA:</strong> Re-observe Orion Nebula for color-gradient comparison</li>
+        <li><strong>Project TRACK:</strong> Practice ISS & satellite transit capture methods</li>
+        <li><strong>Project 3I-Prep:</strong> Orbit tracking and observation readiness for interstellar object</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact & Collaborate</h2>
+      <p>Want to collaborate, request raw data, or feature a capture? Reach out:</p>
+      <p class="contact-block">
+        <strong>Email:</strong> <a href="mailto:atharvaaghav6@gmail.com">atharvaaghav6@gmail.com</a><br/>
+        <strong>Instagram:</strong> <a href="https://instagram.com/synthstudio.co" target="_blank" rel="noopener">@synthstudio.co</a>
+      </p>
+
+      <div class="footer-note">
+        <small>All images © SynthSpace Observatory. Please credit SynthSpace Observatory for any reuse. Site built with ♡ by Synth Studio.</small>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">✕</button>
+    <img id="lightbox-img" alt="" />
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
